@@ -1,1 +1,8 @@
-Welcome to the your-tribe-for-life-team-lead wiki!
+## Maandag 11 september
+* Teamcanvas
+* Schetsen
+
+## Maandag 18 september
+* Issues oplossen
+* Issues inschietsen
+* Semantisch werken
