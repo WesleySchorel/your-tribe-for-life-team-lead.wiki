@@ -1,3 +1,6 @@
+# Teamlead
+Dit jaar moet ik als teamlead de eerstejaars helpen en begeleiden. Ik leer hoe ik 1e jaars studenten kan begeleiden bij het uitvoeren van leertaken. Ik draag bij aan de code en design reviews en ben aanwezig voor vragen.
+
 ## MAANDAG 11/09
 Vandaag gingen de eerste jaars teams maken en het teamcanvas invullen. Ik heb tips gegeven hoe je dit het beste kan doen. Wat zijn jullie sterke punten? Waar heb je hulp nodig van anderen? Wat zijn jullie normen en waarden? Ook hebben ze schetsen gemaakt.
 
