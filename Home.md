@@ -82,3 +82,8 @@ Vandaag moesten de eerste jaars feedback verzamelen op hun design door user test
 Vandaag hebben de eerste jaars gekeken naar feedback, feedforward en progressive disclosure. Nadat de eerste jaars zelf aan de slag geweest waren heb ik gecontroleerd of de studenten goed begrepen hadden wat het was. Dit deed ik door te kijken naar hun interactie en te vragen of ze aan mij konden uitleggen waarom het feedback of feedforward naar de gebruiker was.
 
 ## Kampvuursessie
+Tijdens de kampvuursessie hebben we terug keken naar de Do´s en Dont´s die we gemaakt hebben tijdens de analysefase. De maandag groep voor Squad F was bijna elke dag aanwezig. Aan de Do´s hebben we eigelijk wel voldaan. 
+
+Uit het lijstje van de Don´ts hadden we wel meer kunnen verspreiden over de groepjes. Aan het begin van de teamlead periode waren we veel bij dezelfde tafels. Maar de laatste paar weken begonnen we ons meer te verspreiden en hebben zo iedereen wel eens geholpen en gesproken.
+
+
