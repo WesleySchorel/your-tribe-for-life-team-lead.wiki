@@ -25,3 +25,19 @@ Herfstvakantie
 
 ## MAANDAG 30/10
 Vandaag was een workshop Visual Thinking. Ik heb rond gelopen, maar er was weinig behoefte aan hulp. De opdracht was voor iedereen duidelijk.
+
+## MAANDAG 13/11
+
+## MAANDAG 20/11
+
+## MAANDAG 27/11
+
+## MAANDAG 04/12
+
+## MAANDAG 11/12
+
+## VRIJDAG 15/12
+Vandaag moesten de eerste jaars feedback verzamelen op hun design door user tests te doen. Ik heb gekeken naar de senario's die de eerste jaars geschreven hadden voor hun gebruikers en hier wat tips voor gegeven. Vervolgens heb ik bij 8 studenten een user test gedaan. Ik heb gezegt wat er in mij omging tijdens het overvoeren van het senario. Waar ben ik nu op de website? Waar wil ik heen? Wat is een logische stap voor mij? Vervolgens heb ik tips gegeven wat je kan verbeteren om de ervaring van de gebruiker makkelijker of begrijpelijker te maken. 
+
+## MAANDAG 18/12
+Vandaag hebben de eerste jaars gekeken naar feedback, feedforward en progressive disclosure. Nadat de eerste jaars zelf aan de slag geweest waren heb ik gecontroleerd of de studenten goed begrepen hadden wat het was. Dit deed ik door te kijken naar hun interactie en te vragen of ze aan mij konden uitleggen waarom het feedback of feedforward naar de gebruiker was.
