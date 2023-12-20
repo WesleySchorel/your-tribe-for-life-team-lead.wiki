@@ -86,4 +86,5 @@ Tijdens de kampvuursessie hebben we terug keken naar de Do´s en Dont´s die we 
 
 Uit het lijstje van de Don´ts hadden we wel meer kunnen verspreiden over de groepjes. Aan het begin van de teamlead periode waren we veel bij dezelfde tafels. Maar de laatste paar weken begonnen we ons meer te verspreiden en hebben zo iedereen wel eens geholpen en gesproken.
 
+## Issues
 
