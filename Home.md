@@ -37,6 +37,9 @@ Vandaag was een workshop Visual Thinking. Ik heb rond gelopen, maar er was weini
 
 ### MAANDAG 04/12
 
+### VRIJDAG 08/12
+Vandaag hebben de eerste jaars hun microinteractie met javascript gepresenteerd. Ik was met een groepje van 3 eerste jaars en 7 eerste jaars. Ik heb feedback gegeven op de interactie en op de code. Eén van de tips die voorkwam was DRY, andere tips gingen over feedback die de gebruiker krijgt tijdens de interactie.
+
 ### MAANDAG 11/12
 
 ### VRIJDAG 15/12
